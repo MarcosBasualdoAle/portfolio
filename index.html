@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marcos Basualdo, estudiante de Ingeniería de Software de la UNMSM. Proyectos de desarrollo web, backend, APIs y soluciones con IA.">
+  <meta name="theme-color" content="#0b0a13">
+  <title>Marcos Basualdo | Software Developer</title>
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/lenis.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+  <header class="header" id="header">
+    <div class="nav-shell">
+      <a class="brand" href="#inicio" aria-label="Marcos Basualdo, inicio"><span>&lt;</span> MB <span>/&gt;</span></a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
+      <nav id="navigation" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Formación académica</a><a href="#certificados">Certificados</a><a href="#tecnologias">Tecnologías</a>
+      </nav>
+      <a class="nav-cv" href="assets/CV_Marcos_Basualdo.pdf" download>CV <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero wrap" aria-labelledby="hero-name">
+      <div class="hero-scene" aria-hidden="true"><img src="assets/workspace.png" alt="" fetchpriority="high"></div>
+      <div class="hero-content">
+        <p class="hero-location">Lima, Perú · UNMSM</p>
+        <p class="hero-intro">Hola, soy</p>
+        <h1 id="hero-name"><span>Marcos</span><span>Basualdo<span class="accent">.</span></span></h1>
+        <p class="hero-role">Software Developer <span> / </span> Backend &amp; Full Stack</p>
+        <p class="hero-description">Estudiante de Ingeniería de Software. Construyo aplicaciones web, APIs y soluciones con inteligencia artificial.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="assets/CV_Marcos_Basualdo.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="socials" aria-label="Redes sociales">
+          <a class="social" href="https://github.com/MarcosBasualdoAle" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><img src="assets/icons/github.svg" alt=""></a>
+          <a class="social" href="https://www.linkedin.com/in/marcos-basualdo-6ab944277" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><span class="linkedin-icon" aria-hidden="true">in</span></a>
+        </div>
+      </div>
+      <div class="hero-footer"><a class="scroll-link" href="#sobre-mi"><span class="scroll-arrow" aria-hidden="true">↓</span> Explorar trayectoria</a></div>
+    </section>
+
+    <section class="about section wrap" id="sobre-mi" aria-labelledby="about-heading">
+      <div class="section-label"><span class="spark" aria-hidden="true">✳</span> Sobre mí</div>
+      <div class="about-layout">
+        <div class="about-copy">
+          <h2 id="about-heading">Curiosidad, código<br>y <span class="accent">propósito.</span></h2>
+          <p class="lead">Me interesa entender cómo funcionan las cosas y construir soluciones que las hagan funcionar mejor.</p>
+          <p>Estudio Ingeniería de Software en la Universidad Nacional Mayor de San Marcos. Actualmente curso el octavo ciclo y pertenezco al tercio superior. Mi enfoque está en el desarrollo backend, con experiencia académica en integración frontend-backend, APIs REST y bases de datos relacionales.</p>
+          <p>Disfruto trabajar en equipo, aprender nuevas tecnologías y transformar requisitos en funcionalidades útiles para las personas.</p>
+        </div>
+        <div class="about-panel">
+          <div class="profile-monogram" aria-hidden="true">MB<span>.</span></div>
+          <div class="profile-details"><strong>Marcos Luis Basualdo Ale</strong><span>Software Engineering · UNMSM</span></div>
+          <div class="facts"><div><strong>8.º</strong><span>Ciclo universitario</span></div><div><strong>4</strong><span>Proyectos destacados</span></div><div><strong>2027</strong><span>Egreso estimado</span></div></div>
+        </div>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-card"><span class="focus-icon" aria-hidden="true">&lt;/&gt;</span><h3>Desarrollo backend</h3><p>APIs REST, lógica de negocio y persistencia de datos con Java y Spring Boot.</p></article>
+        <article class="focus-card"><span class="focus-icon" aria-hidden="true">▤</span><h3>Aplicaciones web</h3><p>Interfaces con React y JavaScript, integración de servicios y trabajo colaborativo.</p></article>
+        <article class="focus-card"><span class="focus-icon" aria-hidden="true">✳</span><h3>IA e integraciones</h3><p>Conexión con servicios externos, Gemini, mapas e información en tiempo real.</p></article>
+      </div>
+    </section>
+
+    <section class="projects section wrap" id="proyectos" aria-labelledby="projects-heading">
+      <div class="section-label"><span class="spark" aria-hidden="true">✳</span> Portfolio</div>
+      <div class="section-heading"><h2 id="projects-heading">Proyectos<br><span class="accent">seleccionados.</span></h2><p>Cuatro proyectos académicos que muestran mi participación en soluciones de gestión, marketplaces e inteligencia artificial.</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <figure class="research-visual" aria-label="Vista conceptual de la plataforma de investigación">
+            <div class="demo-window"><div class="window-bar"><span></span><span></span><span></span><small>Investigación FISI</small></div><div class="demo-layout"><aside class="demo-sidebar"><b>FISI / II</b><span class="chosen">Inicio</span><span>Proyectos</span><span>Convocatorias</span><span>Reportes</span></aside><div class="demo-content"><div class="demo-heading">Gestión de Investigación <span>+ Nuevo proyecto</span></div><div class="demo-metrics"><div><small>Proyectos</small><b>24</b></div><div><small>En revisión</small><b>8</b></div><div><small>Convocatorias</small><b>3</b></div></div><div class="demo-table"><b>Proyectos recientes</b><div><span>Investigación aplicada</span><i>En curso</i></div><div><span>Innovación tecnológica</span><i>Registro</i></div><div><span>Soluciones digitales</span><i>En curso</i></div></div></div></div></div>
+            <figcaption>Vista conceptual · Datos ilustrativos</figcaption>
+          </figure>
+          <div class="project-body"><div class="project-type">FULL STACK · INVESTIGACIÓN</div><h3>Gestión de proyectos de investigación</h3><p>Plataforma para centralizar información académica y facilitar el registro, consulta y consolidación de proyectos de la FISI.</p><div class="chips"><span>Web</span><span>Datos relacionales</span><span>Integración</span></div><details><summary>Mi contribución</summary><ul><li>Sincronización, carga masiva y alertas de convocatorias.</li><li>Integración de funciones administrativas y exportación de reportes.</li></ul></details></div>
+        </article>
+        <article class="project-card">
+          <a class="project-preview" href="https://al-toque-nine.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Abrir demo de AlToque">
+            <img src="assets/altoque.jpg" alt="Portada de AlToque con opciones para buscar profesionales y ofrecer servicios" loading="lazy">
+          </a>
+          <div class="project-body"><div class="project-type">FULL STACK · MARKETPLACE</div><h3>AlToque</h3><p>Marketplace que conecta clientes con técnicos locales para servicios del hogar, con seguimiento en tiempo real.</p><div class="chips"><span>Mapbox</span><span>Supabase Realtime</span></div><details><summary>Mi contribución</summary><ul><li>Rastreo en vivo, reseñas bidireccionales y perfiles públicos.</li><li>Estadísticas en tiempo real y funcionalidades de conexión.</li></ul></details><div class="project-links"><a class="button small primary" href="https://al-toque-nine.vercel.app" target="_blank" rel="noopener noreferrer">Ver demo ↗</a><a class="button small secondary" href="https://github.com/Geleon515/AlToque" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+        </article>
+        <article class="project-card">
+          <a class="project-preview" href="https://marketing-crm-pearl.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Abrir demo de Marketing CRM">
+            <img src="assets/crm.jpg" alt="Inicio de sesión del módulo de Marketing CRM" loading="lazy">
+          </a>
+          <div class="project-body"><div class="project-type">BACKEND · CRM</div><h3>Marketing CRM</h3><p>Sistema de campañas y gestión de encuestas con identificación de prospectos para el seguimiento comercial.</p><div class="chips"><span>Java</span><span>Spring Boot</span><span>React</span><span>MySQL</span></div><details><summary>Mi contribución</summary><ul><li>Modelo de datos y persistencia para encuestas personalizadas.</li><li>Alerta de urgencia que deriva prospectos al módulo de telemarketing.</li><li>Diseño de APIs REST y criterios de aceptación en Jira.</li></ul></details><div class="project-links"><a class="button small primary" href="https://marketing-crm-pearl.vercel.app" target="_blank" rel="noopener noreferrer">Ver demo ↗</a><a class="button small secondary" href="https://github.com/MarcosBasualdoAle/CRM-Marketing-Module" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+        </article>
+        <article class="project-card">
+          <a class="project-preview" href="https://tutor-virtual-sigma.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Abrir demo de Tutor Virtual">
+            <img src="assets/tutor.jpg" alt="Pantalla de bienvenida y acceso de Tutor Virtual" loading="lazy">
+          </a>
+          <div class="project-body"><div class="project-type">BACKEND · INTELIGENCIA ARTIFICIAL</div><h3>Tutor Virtual</h3><p>Plataforma que interpreta imágenes y consultas de lenguaje natural para resolver problemas matemáticos con IA.</p><div class="chips"><span>Gemini API</span><span>React</span><span>Node.js</span><span>REST</span></div><details><summary>Mi contribución</summary><ul><li>Implementación del chatbot e integración de Google Generative AI.</li><li>Servicios backend para interpretación y resolución de ejercicios.</li></ul></details><div class="project-links"><a class="button small primary" href="https://tutor-virtual-sigma.vercel.app" target="_blank" rel="noopener noreferrer">Ver demo ↗</a><a class="button small secondary" href="https://github.com/Miguel-Taco/TUTOR-VIRTUAL" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+        </article>
+      </div>
+      <div class="more-projects"><a class="button secondary" href="https://github.com/MarcosBasualdoAle" target="_blank" rel="noopener noreferrer">Explorar mi GitHub ↗</a></div>
+    </section>
+
+    <section class="experience section" id="experiencia" aria-labelledby="experience-heading">
+      <div class="wrap">
+        <div class="section-label"><span class="spark" aria-hidden="true">✳</span> Trayectoria</div>
+        <div class="section-heading"><h2 id="experience-heading">Formación <br><span class="accent">académica</span></h2><p>Mi recorrido académico y las responsabilidades que he asumido en proyectos universitarios.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><div class="timeline-title"><p>2023 — Actualidad</p><h3>Ingeniería de Software</h3><span>Universidad Nacional Mayor de San Marcos</span></div><div class="timeline-marker" aria-hidden="true"></div><div class="timeline-details"><ul><li>Estudiante de octavo ciclo en la Facultad de Ingeniería de Sistemas e Informática.</li><li>Perteneciente al tercio superior.</li><li>Egreso estimado en diciembre de 2027.</li></ul></div></article>
+          <article class="timeline-item"><div class="timeline-title"><p>Proyectos universitarios</p><h3>Desarrollador Full Stack</h3><span>Gestión de investigación · AlToque</span></div><div class="timeline-marker" aria-hidden="true"></div><div class="timeline-details"><ul><li>Colaboré en la centralización, consulta y exportación de información de investigación.</li><li>Integré seguimiento de técnicos en tiempo real con Mapbox y Supabase.</li><li>Desarrollé funcionalidades web en coordinación con el equipo.</li></ul></div></article>
+          <article class="timeline-item"><div class="timeline-title"><p>Proyectos universitarios</p><h3>Desarrollo Backend e IA</h3><span>CRM Marketing · Tutor Virtual</span></div><div class="timeline-marker" aria-hidden="true"></div><div class="timeline-details"><ul><li>Implementé gestión de encuestas y derivación de prospectos al área de telemarketing.</li><li>Integré Gemini para interpretar imágenes y resolver ejercicios matemáticos.</li><li>Coordiné criterios de aceptación, APIs REST y control de versiones.</li></ul></div></article>
+        </div>
+
+        <section id="certificados" class="certificates" aria-labelledby="certificates-heading">
+          <h3 id="certificates-heading">Certificados y <span class="accent">reconocimientos.</span></h3>
+          <div class="deck" role="group" aria-roledescription="carrusel" aria-label="Documentos académicos">
+            <article class="certificate">
+              <a href="assets/certificados/cisco.jpg" class="paper"><img src="assets/certificados/cisco.jpg" alt="Ampliar certificado de Cisco Networking Academy" loading="lazy"></a>
+              <div class="certificate-copy">
+                <p class="certificate-date">22 de abril de 2026</p>
+                <h4>CCNA · Introducción a las redes</h4>
+                <p class="issuer">Cisco Networking Academy</p>
+                <p>Completé el curso introductorio del programa CCNA, impartido por la Universidad Nacional de Ingeniería.</p>
+              </div>
+            </article>
+            <article class="certificate">
+              <a href="assets/certificados/redes-uni.jpg" class="paper"><img src="assets/certificados/redes-uni.jpg" alt="Ampliar certificado de Fundamentos de redes" loading="lazy"></a>
+              <div class="certificate-copy">
+                <p class="certificate-date">Enero – marzo de 2026 · 24 horas</p>
+                <h4>CCNA Cisco · Fundamentos de redes</h4>
+                <p class="issuer">Universidad Nacional de Ingeniería</p>
+                <p>Estudié los modelos OSI y TCP/IP, IPv4, IPv6 y subredes. Practiqué la configuración de Cisco IOS y SSH.</p>
+              </div>
+            </article>
+            <article class="certificate">
+              <a href="assets/certificados/ingles.jpg" class="paper"><img src="assets/certificados/ingles.jpg" alt="Ampliar certificado de inglés intermedio" loading="lazy"></a>
+              <div class="certificate-copy">
+                <p class="certificate-date">Febrero de 2025 – abril de 2026</p>
+                <h4>Inglés intermedio</h4>
+                <p class="issuer">Centro de Idiomas · UNMSM</p>
+                <p>Completé 280 horas pedagógicas de inglés para obtener el certificado de nivel intermedio.</p>
+              </div>
+            </article>
+            <article class="certificate">
+              <a href="assets/certificados/ponente.jpg" class="paper"><img src="assets/certificados/ponente.jpg" alt="Ampliar certificado de ponente" loading="lazy"></a>
+              <div class="certificate-copy">
+                <p class="certificate-date">22 de julio de 2026 · 5 horas lectivas</p>
+                <h4>Ponente en el I Congreso «Shark Tank»</h4>
+                <p class="issuer">FISI · UNMSM</p>
+                <p>Participé como ponente en la primera edición del congreso de la Facultad de Ingeniería de Sistemas e Informática.</p>
+              </div>
+            </article>
+            <article class="certificate">
+              <a href="assets/certificados/organizador.jpg" class="paper"><img src="assets/certificados/organizador.jpg" alt="Ampliar certificado de organizador" loading="lazy"></a>
+              <div class="certificate-copy">
+                <p class="certificate-date">Semestre 2025-II</p>
+                <h4>Organizador · Educación digital</h4>
+                <p class="issuer">CERSEU · FISI · UNMSM</p>
+                <p>Coorganicé un proyecto de educación digital y mantenimiento tecnológico sostenible en la I. E. 1148 Juana Infantes Vera.</p>
+              </div>
+            </article>
+            <div class="deck-controls" hidden>
+              <button type="button" aria-label="Certificado anterior" data-step="-1">←</button>
+              <span class="deck-count" aria-hidden="true"></span>
+              <button type="button" aria-label="Certificado siguiente" data-step="1">→</button>
+              <button type="button" class="expand" aria-haspopup="dialog">Ampliar <span aria-hidden="true">↗</span></button>
+              <span class="deck-status" role="status"></span>
+            </div>
+          </div>
+          <dialog class="certificate-viewer" aria-label="Documento ampliado" data-lenis-prevent>
+            <form method="dialog"><button aria-label="Cerrar vista ampliada" autofocus>×</button></form>
+            <img alt="">
+          </dialog>
+        </section>
+      </div>
+    </section>
+
+    <section class="stack section" id="tecnologias" aria-labelledby="stack-heading"><div class="wrap">
+      <div class="section-label"><span class="spark" aria-hidden="true">✳</span> Herramientas</div>
+      <div class="section-heading"><h2 id="stack-heading">Mi <span class="accent">stack.</span></h2><p>Tecnologías que he aplicado durante mi formación y desarrollo de proyectos.</p></div>
+      <div class="stack-grid">
+        <article class="stack-group"><h3>Backend &amp; datos</h3><div class="tech-list"><span><span class="tech-text">J</span> Java</span><span><img src="assets/icons/springboot.svg" alt="">Spring Boot</span><span><img src="assets/icons/mysql.svg" alt="">MySQL / SQL</span><span><span class="tech-text">{ }</span>APIs REST</span></div></article>
+        <article class="stack-group"><h3>Frontend</h3><div class="tech-list"><span><img src="assets/icons/react.svg" alt="">React</span><span><img src="assets/icons/javascript.svg" alt="">JavaScript</span><span><img src="assets/icons/html5.svg" alt="">HTML</span><span><img src="assets/icons/css.svg" alt="">CSS</span></div></article>
+        <article class="stack-group"><h3>Integraciones &amp; IA</h3><div class="tech-list"><span><img src="assets/icons/googlegemini.svg" alt="">Gemini API</span><span><img src="assets/icons/supabase.svg" alt="">Supabase</span><span><img src="assets/icons/mapbox.svg" alt="">Mapbox</span></div></article>
+        <article class="stack-group"><h3>Colaboración</h3><div class="tech-list"><span><img src="assets/icons/git.svg" alt="">Git</span><span><img src="assets/icons/github.svg" alt="">GitHub</span><span><img src="assets/icons/jira.svg" alt="">Jira</span></div></article>
+      </div>
+    </div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#inicio"><span>&lt;</span> MB <span>/&gt;</span></a><p>© 2026 Marcos Basualdo · Lima, Perú</p><a href="#inicio">Volver arriba ↑</a></footer>
+  <div class="floating-actions"><a class="back-top" href="#inicio" aria-label="Volver arriba" title="Volver arriba">↑</a></div>
+</body>
+</html>
